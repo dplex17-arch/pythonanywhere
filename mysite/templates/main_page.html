@@ -19,7 +19,7 @@
                 <span class="icon-bar"></span>
                 <span class="icon-bar"></span>
                 <span class="icon-bar"></span>
-  
+
           </button>
             <a class="navbar-brand" href="#">My scratchpad</a>
         </div>
@@ -28,31 +28,21 @@
 
 
 <div class="container">
-        <div>
-            This is the first dummy comment.
-<div class="row">
-        </div>
-
-        <div>
-            This is the the second dummy comment.  It's no more interesting
-            than the first.
-<div class="row">
-        </div>
-
-        <div>
-            This is the third dummy comment.  It's actually quite exciting!
-<div class="row">
-        </div>
+        {% for comment in comments %}
+    <div class="row">
+        {{ comment }}
+    </div>
+        {% endfor %}
 
         <div>
             <form action="." method="POST">
-                <textarea class="form-control name="contents" placeholder="Enter a comment">
+                <textarea class="form-control" name="contents" placeholder="Enter a comment">
 </textarea>
 
 
                 <input type="submit" class="btn btn-success" value="Post comment">
             </form>
-<div class="row">       
+<div class="row">
  </div>
 </div><!-- /.container -->
     </body>
